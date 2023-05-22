@@ -35,3 +35,6 @@ const video = await spyter.getVideo(
 - [Documentation](https://github.com/wgumenyuk/spyter/wiki)
 - [GitHub](https://github.com/wgumenyuk/spyter)
 - [NPM](https://npmjs.com/package/spyter)
+
+## License
+[![license](https://img.shields.io/github/license/wgumenyuk/spyter?label=License&style=flat-square)](https://github.com/wgumenyuk/spyter/blob/main/LICENCE)

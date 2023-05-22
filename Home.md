@@ -5,8 +5,19 @@ Spyter is a modern, audio-focused YouTube crawler for Node.js. It allows you to 
 - No dependencies
 
 ## Overview
+- [Installation](#installation)
+- [Quick Start](#quick-start)
 - [API](https://github.com/wgumenyuk/spyter/wiki/API)
-- [Usage with *discord.js*](https://github.com/wgumenyuk/spyter/wiki/Usage-with-discord.js)
+    - [Usage with *discord.js*](https://github.com/wgumenyuk/spyter/wiki/Usage-with-discord.js)
+- [Links](#links)
+- [License](#license)
+
+## Installation
+**Node.js v18.0.0 or newer is required.**
+
+```sh-session
+$ npm install spyter
+```
 
 ## Quick Start
 ```ts

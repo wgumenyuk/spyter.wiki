@@ -170,6 +170,8 @@ Audio format.
 | `bitrate` | `number` | Audio bitrate. |
 | `isLive?` | `boolean` | Whether the format is a live format or not. |
 
+> ⚠️ **Note:** Livestreams can only be played via formats that have the `isLive` property, otherwise you will only get a small portion of the audio.
+
 <br/>
 
 ### `Thumbnail`

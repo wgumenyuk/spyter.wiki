@@ -1,5 +1,9 @@
 Spyter is a modern, audio-focused YouTube crawler for Node.js. It allows you to easily search YouTube and retrieve information about playlists and videos.
 
+- Modern and consistent API
+- Performant
+- No dependencies
+
 ## Overview
 - [API](https://github.com/wgumenyuk/spyter/wiki/API)
 - [Usage with *discord.js*](https://github.com/wgumenyuk/spyter/wiki/Usage-with-discord.js)

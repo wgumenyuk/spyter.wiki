@@ -134,7 +134,7 @@ Video.
 | `isLive` | `boolean` | Whether a video is a livestream or not. |
 | `formats` | [`Format[]`](#format) | List of available audio formats. |
 
-> ⚠️ **Note:** `formats` is filled with available audio formats only when using the [`getVideo()`](getvideourl-options) or [`getVideoFormats()`](getvideoformatsurl-options) methods.
+> ⚠️ **Note:** `formats` is filled with available audio formats only when using the [`getVideo()`](#getvideourl-options) or [`getVideoFormats()`](#getvideoformatsurl-options) methods.
 
 <br/>
 

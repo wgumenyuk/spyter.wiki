@@ -15,9 +15,14 @@ connection.subscribe(audioPlayer);
 // Prince - Purple Rain (Live At Paisley Park, 1999)
 const formats = await spyter.getVideoFormats("https://www.youtube.com/watch?v=ryT-ltTDCko");
 
+// In case of livestreams, find live audio formats
+const format =
+    formats.find((format) => format.isLive) ||
+    formats[formats.length - 1];
+
 const stream = new FFmpeg({
     args: [
-        "-i", formats[formats.length - 1].url,
+        "-i", format.url,
         "-analyzeduration", "0",
         "-loglevel", "0",
         "-f", "opus",
@@ -34,6 +39,8 @@ const stream = new FFmpeg({
 const resource = createAudioResource(ffmpeg);
 audioPlayer.play(resource);
 ```
+
+> ⚠️ Note: For livestreams, it is necessary to use formats that have the `isLive` property, otherwise you will only get a small portion of the audio.
 
 # Resources
 - [`prism-media` documentation](https://amishshah.github.io/prism-media/)

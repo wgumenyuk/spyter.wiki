@@ -36,7 +36,7 @@ const stream = new FFmpeg({
     shell: false
 });
 
-const resource = createAudioResource(ffmpeg);
+const resource = createAudioResource(stream);
 audioPlayer.play(resource);
 ```
 

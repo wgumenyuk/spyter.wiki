@@ -1,7 +1,7 @@
 Unlike other packages, Spyter **does not** create readable streams that can be directly passed to *discord.js*.
 The recommended way to use Spyter with *discord.js* is to use a custom `FFmpeg` stream from [`prism-media`](https://npmjs.com/package/prism-media).
 
-# Example
+## Example
 ```ts
 import * as spyter from "spyter";
 import { joinVoiceChannel, createAudioPlayer, createAudioResource } from "@discordjs/voice";

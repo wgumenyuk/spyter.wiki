@@ -3,7 +3,7 @@ The recommended way to use Spyter with *discord.js* is to use a custom `FFmpeg` 
 
 # Example
 ```ts
-import spyter from "spyter";
+import * as spyter from "spyter";
 import { joinVoiceChannel, createAudioPlayer, createAudioResource } from "@discordjs/voice";
 import { FFmpeg } from "prism-media";
 

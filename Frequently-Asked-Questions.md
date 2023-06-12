@@ -9,7 +9,7 @@ Spyter is for developers who want to **retrieve information about YouTube videos
 <br/>
 
 # Can I also download videos or movies with Spyter?
-No, Spyter is **by design only able to download audio** from videos and livestreams.
+No, Spyter is **by design only able to retrieve audio** from videos and livestreams.
 
 <br/>
 

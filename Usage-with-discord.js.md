@@ -3,17 +3,23 @@ The recommended way to use Spyter with *discord.js* is to use a custom `FFmpeg` 
 
 # Example
 ```ts
-import * as spyter from "spyter";
-import { joinVoiceChannel, createAudioPlayer, createAudioResource } from "@discordjs/voice";
+import spyter from "spyter";
+import {
+    joinVoiceChannel,
+    createAudioPlayer,
+    createAudioResource
+} from "@discordjs/voice";
 import { FFmpeg } from "prism-media";
 
-const connection = joinVoiceChannel(...);
+const connection = joinVoiceChannel(/* ... */);
 
 const audioPlayer = createAudioPlayer();
 connection.subscribe(audioPlayer);
 
 // Prince - Purple Rain (Live At Paisley Park, 1999)
-const formats = await spyter.getVideoFormats("https://www.youtube.com/watch?v=ryT-ltTDCko");
+const formats = await spyter.getVideoFormats(
+    "https://www.youtube.com/watch?v=ryT-ltTDCko"
+);
 
 // In case of livestreams, find live audio formats
 const format =

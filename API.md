@@ -78,7 +78,7 @@ Performs a search on YouTube.
 
 | Parameter | Type | Optional | Default | Description |
 |---|---|---|---|---|
-| `url` | `string` | ❌ |  | Playlist URL. |
+| `query` | `string` | ❌ |  | Query. |
 | `options` | [`SearchOptions`](#searchoptions) | ✔️ | See [`SearchOptions`](#searchoptions). | Search options. |
 
 **Returns:** <pre>Promise&lt;<a href="#videometa">VideoMeta</a>[]&gt;</pre>
